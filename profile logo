@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>hello world</title>
+    
+    <style> 
+      #container{
+        height:250px;
+        width:420px;
+        border:1px solid;
+        display:flex;
+        background-image:linear-gradient(to right,pink,white)
+      }
+      #profilepic{
+        height:250px;
+        width:200px;
+        border:1px solid;
+      }
+      #profiledetails{
+        height:250px;
+        width:200px;
+        border:1px solid;
+        margin-left:10px;
+        margin-right:10px;
+      }
+      img{
+         height:120px;
+        width:150px;
+        margin-left:10px;
+        margin-right:10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id=container>
+      <div id= "profilepic">
+        <img src=https://cdn-icons-png.magnific.com/512/6833/6833605.png
+        
+        <p>shimika</p>
+        <p>web developed</p>
+        </div>
+        <div id=profiledetails>
+        <div id="title">PROFILE DETAILS</div>
+        <div id="name">Name:shimika</div>
+        <div id="father name">Father name:xxxxxxx</div>
+        <div id="age">email:xxxxxxx</div>
+        <div id="num">moblie number:xxxxxxxx</div>
+        <div id="D.O.B">D.O.B:12.4.2008</div>
+        <div id="degree">Degree: B SC CS AIDS</div>
+
+
+      </div>
+      
+  </body>
+</html>
